@@ -166,6 +166,17 @@
    }
   },
   {
+   "n": "GO DREAM",
+   "cb": "5 %",
+   "cat": "Oplevelser & underholdning",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "go-dream_10bbbf46_1x1.jpg",
+    "4x5": "go-dream_10bbbf46_4x5.jpg",
+    "9x16": "go-dream_10bbbf46_9x16.jpg"
+   }
+  },
+  {
    "n": "HelloFresh",
    "cb": "200 kr",
    "cat": "Dagligvarer",
@@ -221,17 +232,6 @@
    }
   },
   {
-   "n": "Stelton.com",
-   "cb": "10 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "stelton_9793834e_1x1.jpg",
-    "4x5": "stelton_9793834e_4x5.jpg",
-    "9x16": "stelton_9793834e_9x16.jpg"
-   }
-  },
-  {
    "n": "3 Internet",
    "cb": "200 kr",
    "cat": "Services",
@@ -254,17 +254,6 @@
    }
   },
   {
-   "n": "Sephora",
-   "cb": "6 %",
-   "cat": "Skønhed & pleje",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "sephora_946934a6_1x1.jpg",
-    "4x5": "sephora_946934a6_4x5.jpg",
-    "9x16": "sephora_946934a6_9x16.jpg"
-   }
-  },
-  {
    "n": "BabySam",
    "cb": "5 %",
    "cat": "Børn",
@@ -273,6 +262,17 @@
     "1x1": "babysam_3beef881_1x1.jpg",
     "4x5": "babysam_3beef881_4x5.jpg",
     "9x16": "babysam_3beef881_9x16.jpg"
+   }
+  },
+  {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
    }
   },
   {
@@ -441,17 +441,6 @@
    }
   },
   {
-   "n": "Dyson",
-   "cb": "2 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
-   }
-  },
-  {
    "n": "Gastrotools",
    "cb": "7 %",
    "cat": "Bolig & have",
@@ -474,14 +463,14 @@
    }
   },
   {
-   "n": "Hunkemöller",
-   "cb": "8 %",
-   "cat": "Mode",
+   "n": "JBL",
+   "cb": "2 %",
+   "cat": "Elektronik",
    "tier": "catalog",
    "imgs": {
-    "1x1": "hunkemoller_0af78903_1x1.jpg",
-    "4x5": "hunkemoller_0af78903_4x5.jpg",
-    "9x16": "hunkemoller_0af78903_9x16.jpg"
+    "1x1": "jbl-com_dfa3be96_1x1.jpg",
+    "4x5": "jbl-com_dfa3be96_4x5.jpg",
+    "9x16": "jbl-com_dfa3be96_9x16.jpg"
    }
   },
   {
@@ -570,6 +559,17 @@
     "1x1": "selected_4aba265e_1x1.jpg",
     "4x5": "selected_4aba265e_4x5.jpg",
     "9x16": "selected_4aba265e_9x16.jpg"
+   }
+  },
+  {
+   "n": "Sephora",
+   "cb": "6 %",
+   "cat": "Skønhed & pleje",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "sephora_946934a6_1x1.jpg",
+    "4x5": "sephora_946934a6_4x5.jpg",
+    "9x16": "sephora_946934a6_9x16.jpg"
    }
   },
   {
