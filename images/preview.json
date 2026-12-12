@@ -243,17 +243,6 @@
    }
   },
   {
-   "n": "Pieces",
-   "cb": "6 %",
-   "cat": "Mode",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "pieces_caa23863_1x1.jpg",
-    "4x5": "pieces_caa23863_4x5.jpg",
-    "9x16": "pieces_caa23863_9x16.jpg"
-   }
-  },
-  {
    "n": "Sephora",
    "cb": "6 %",
    "cat": "Skønhed & pleje",
@@ -273,6 +262,17 @@
     "1x1": "apopro_d645d068_1x1.jpg",
     "4x5": "apopro_d645d068_4x5.jpg",
     "9x16": "apopro_d645d068_9x16.jpg"
+   }
+  },
+  {
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
    }
   },
   {
@@ -452,17 +452,6 @@
    }
   },
   {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
-   }
-  },
-  {
    "n": "Gastrotools",
    "cb": "5 %",
    "cat": "Bolig & have",
@@ -485,14 +474,14 @@
    }
   },
   {
-   "n": "Hugo P",
+   "n": "Kaffepro",
    "cb": "5 %",
-   "cat": "Mode",
+   "cat": "Elektronik",
    "tier": "catalog",
    "imgs": {
-    "1x1": "hugo-p_3d1421a4_1x1.jpg",
-    "4x5": "hugo-p_3d1421a4_4x5.jpg",
-    "9x16": "hugo-p_3d1421a4_9x16.jpg"
+    "1x1": "kaffepro_28b80021_1x1.jpg",
+    "4x5": "kaffepro_28b80021_4x5.jpg",
+    "9x16": "kaffepro_28b80021_9x16.jpg"
    }
   },
   {
@@ -559,6 +548,17 @@
     "1x1": "outnorth_a8c64eae_1x1.jpg",
     "4x5": "outnorth_a8c64eae_4x5.jpg",
     "9x16": "outnorth_a8c64eae_9x16.jpg"
+   }
+  },
+  {
+   "n": "Pieces",
+   "cb": "6 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "pieces_caa23863_1x1.jpg",
+    "4x5": "pieces_caa23863_4x5.jpg",
+    "9x16": "pieces_caa23863_9x16.jpg"
    }
   },
   {
