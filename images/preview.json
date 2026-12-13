@@ -243,36 +243,36 @@
    }
   },
   {
-   "n": "Sephora",
+   "n": "The Nap",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
+   }
+  },
+  {
+   "n": "Pieces",
    "cb": "6 %",
-   "cat": "Skønhed & pleje",
+   "cat": "Mode",
    "tier": "popular",
    "imgs": {
-    "1x1": "sephora_946934a6_1x1.jpg",
-    "4x5": "sephora_946934a6_4x5.jpg",
-    "9x16": "sephora_946934a6_9x16.jpg"
+    "1x1": "pieces_caa23863_1x1.jpg",
+    "4x5": "pieces_caa23863_4x5.jpg",
+    "9x16": "pieces_caa23863_9x16.jpg"
    }
   },
   {
-   "n": "Apopro",
-   "cb": "4 %",
-   "cat": "Skønhed & pleje",
+   "n": "Gastrotools",
+   "cb": "5 %",
+   "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "apopro_d645d068_1x1.jpg",
-    "4x5": "apopro_d645d068_4x5.jpg",
-    "9x16": "apopro_d645d068_9x16.jpg"
-   }
-  },
-  {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
@@ -430,6 +430,17 @@
    }
   },
   {
+   "n": "Apopro",
+   "cb": "4 %",
+   "cat": "Skønhed & pleje",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "apopro_d645d068_1x1.jpg",
+    "4x5": "apopro_d645d068_4x5.jpg",
+    "9x16": "apopro_d645d068_9x16.jpg"
+   }
+  },
+  {
    "n": "BabySam",
    "cb": "5 %",
    "cat": "Børn",
@@ -452,14 +463,14 @@
    }
   },
   {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
    "tier": "catalog",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
    }
   },
   {
@@ -471,17 +482,6 @@
     "1x1": "gourmetshoppen_76c8e898_1x1.jpg",
     "4x5": "gourmetshoppen_76c8e898_4x5.jpg",
     "9x16": "gourmetshoppen_76c8e898_9x16.jpg"
-   }
-  },
-  {
-   "n": "Kaffepro",
-   "cb": "5 %",
-   "cat": "Elektronik",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "kaffepro_28b80021_1x1.jpg",
-    "4x5": "kaffepro_28b80021_4x5.jpg",
-    "9x16": "kaffepro_28b80021_9x16.jpg"
    }
   },
   {
@@ -551,17 +551,6 @@
    }
   },
   {
-   "n": "Pieces",
-   "cb": "6 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "pieces_caa23863_1x1.jpg",
-    "4x5": "pieces_caa23863_4x5.jpg",
-    "9x16": "pieces_caa23863_9x16.jpg"
-   }
-  },
-  {
    "n": "Selected",
    "cb": "6 %",
    "cat": "Mode",
@@ -573,14 +562,25 @@
    }
   },
   {
-   "n": "The Nap",
-   "cb": "8 %",
+   "n": "Sephora",
+   "cb": "6 %",
+   "cat": "Skønhed & pleje",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "sephora_946934a6_1x1.jpg",
+    "4x5": "sephora_946934a6_4x5.jpg",
+    "9x16": "sephora_946934a6_9x16.jpg"
+   }
+  },
+  {
+   "n": "Støvsugerbanden",
+   "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
+    "1x1": "stovsugerbanden_a55cdaa0_1x1.jpg",
+    "4x5": "stovsugerbanden_a55cdaa0_4x5.jpg",
+    "9x16": "stovsugerbanden_a55cdaa0_9x16.jpg"
    }
   },
   {
