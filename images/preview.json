@@ -100,6 +100,17 @@
    }
   },
   {
+   "n": "Tinordic",
+   "cb": "12 %",
+   "cat": "Bolig & have",
+   "tier": "highest",
+   "imgs": {
+    "1x1": "tinordic_ad153df4_1x1.jpg",
+    "4x5": "tinordic_ad153df4_4x5.jpg",
+    "9x16": "tinordic_ad153df4_9x16.jpg"
+   }
+  },
+  {
    "n": "Nordic Water",
    "cb": "12 %",
    "cat": "Bolig & have",
@@ -113,7 +124,7 @@
   {
    "n": "Nordisk Diamant",
    "cb": "12 %",
-   "cat": "Webshop",
+   "cat": "Mode",
    "tier": "highest",
    "imgs": {
     "1x1": "nordisk-diamant_17254e6a_1x1.jpg",
@@ -130,17 +141,6 @@
     "1x1": "cartel-copenhagen_8c70829c_1x1.jpg",
     "4x5": "cartel-copenhagen_8c70829c_4x5.jpg",
     "9x16": "cartel-copenhagen_8c70829c_9x16.jpg"
-   }
-  },
-  {
-   "n": "Anodyne",
-   "cb": "10 %",
-   "cat": "Skønhed & pleje",
-   "tier": "highest",
-   "imgs": {
-    "1x1": "anodyne_b6f355db_1x1.jpg",
-    "4x5": "anodyne_b6f355db_4x5.jpg",
-    "9x16": "anodyne_b6f355db_9x16.jpg"
    }
   },
   {
@@ -171,9 +171,9 @@
    "cat": "Oplevelser & underholdning",
    "tier": "popular",
    "imgs": {
-    "1x1": "go-dream_10bbbf46_1x1.jpg",
-    "4x5": "go-dream_10bbbf46_4x5.jpg",
-    "9x16": "go-dream_10bbbf46_9x16.jpg"
+    "1x1": "go-dream_a1b9cc95_1x1.jpg",
+    "4x5": "go-dream_a1b9cc95_4x5.jpg",
+    "9x16": "go-dream_a1b9cc95_9x16.jpg"
    }
   },
   {
@@ -232,6 +232,17 @@
    }
   },
   {
+   "n": "Stelton.com",
+   "cb": "10 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "stelton_9793834e_1x1.jpg",
+    "4x5": "stelton_9793834e_4x5.jpg",
+    "9x16": "stelton_9793834e_9x16.jpg"
+   }
+  },
+  {
    "n": "3 Internet",
    "cb": "200 kr",
    "cat": "Services",
@@ -240,17 +251,6 @@
     "1x1": "3-internet_1cc614ee_1x1.jpg",
     "4x5": "3-internet_1cc614ee_4x5.jpg",
     "9x16": "3-internet_1cc614ee_9x16.jpg"
-   }
-  },
-  {
-   "n": "The Nap",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
@@ -265,14 +265,47 @@
    }
   },
   {
-   "n": "Gastrotools",
+   "n": "LEGO",
    "cb": "5 %",
-   "cat": "Bolig & have",
+   "cat": "Børn",
    "tier": "popular",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
+    "1x1": "lego_e16f83f3_1x1.jpg",
+    "4x5": "lego_e16f83f3_4x5.jpg",
+    "9x16": "lego_e16f83f3_9x16.jpg"
+   }
+  },
+  {
+   "n": "Min Støvsuger",
+   "cb": "5 %",
+   "cat": "Bolig & have",
+   "tier": "newest",
+   "imgs": {
+    "1x1": "min-stovsuger_01ad3981_1x1.jpg",
+    "4x5": "min-stovsuger_01ad3981_4x5.jpg",
+    "9x16": "min-stovsuger_01ad3981_9x16.jpg"
+   }
+  },
+  {
+   "n": "NOFILTERLAB.dk",
+   "cb": "10 %",
+   "cat": "Skønhed & pleje",
+   "tier": "newest",
+   "imgs": {
+    "1x1": "nofilter-lab_7b58495c_1x1.jpg",
+    "4x5": "nofilter-lab_7b58495c_4x5.jpg",
+    "9x16": "nofilter-lab_7b58495c_9x16.jpg"
+   }
+  },
+  {
+   "n": "Housezone",
+   "cb": "5 %",
+   "cat": "Bolig & have",
+   "tier": "newest",
+   "imgs": {
+    "1x1": "housezone_251e990b_1x1.jpg",
+    "4x5": "housezone_251e990b_4x5.jpg",
+    "9x16": "housezone_251e990b_9x16.jpg"
    }
   },
   {
@@ -287,14 +320,14 @@
    }
   },
   {
-   "n": "Alensa",
-   "cb": "2 %",
-   "cat": "Webshop",
+   "n": "Kitcho",
+   "cb": "6 %",
+   "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "alensa_13fe7c90_1x1.jpg",
-    "4x5": "alensa_13fe7c90_4x5.jpg",
-    "9x16": "alensa_13fe7c90_9x16.jpg"
+    "1x1": "kitcho_ac24ad97_1x1.jpg",
+    "4x5": "kitcho_ac24ad97_4x5.jpg",
+    "9x16": "kitcho_ac24ad97_9x16.jpg"
    }
   },
   {
@@ -309,14 +342,14 @@
    }
   },
   {
-   "n": "Bambustøj.dk",
+   "n": "Daily Living",
    "cb": "6 %",
-   "cat": "Mode",
+   "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "bambustoj_58c25a02_1x1.jpg",
-    "4x5": "bambustoj_58c25a02_4x5.jpg",
-    "9x16": "bambustoj_58c25a02_9x16.jpg"
+    "1x1": "daily-living_73c094c0_1x1.jpg",
+    "4x5": "daily-living_73c094c0_4x5.jpg",
+    "9x16": "daily-living_73c094c0_9x16.jpg"
    }
   },
   {
@@ -331,14 +364,14 @@
    }
   },
   {
-   "n": "Modekompagniet",
+   "n": "EasyGardin",
    "cb": "5 %",
-   "cat": "Mode",
+   "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "modekompagniet_4915a4a5_1x1.jpg",
-    "4x5": "modekompagniet_4915a4a5_4x5.jpg",
-    "9x16": "modekompagniet_4915a4a5_9x16.jpg"
+    "1x1": "easygardin_f37a9fac_1x1.jpg",
+    "4x5": "easygardin_f37a9fac_4x5.jpg",
+    "9x16": "easygardin_f37a9fac_9x16.jpg"
    }
   },
   {
@@ -353,17 +386,6 @@
    }
   },
   {
-   "n": "Luxbaby",
-   "cb": "8 %",
-   "cat": "Børn",
-   "tier": "newest",
-   "imgs": {
-    "1x1": "luxbaby_4542b35e_1x1.jpg",
-    "4x5": "luxbaby_4542b35e_4x5.jpg",
-    "9x16": "luxbaby_4542b35e_9x16.jpg"
-   }
-  },
-  {
    "n": "PremiumLED.dk",
    "cb": "10 %",
    "cat": "Bolig & have",
@@ -375,14 +397,14 @@
    }
   },
   {
-   "n": "Speed24",
-   "cb": "3 %",
+   "n": "Alensa",
+   "cb": "2 %",
    "cat": "Webshop",
    "tier": "newest",
    "imgs": {
-    "1x1": "speed24_29d39b7d_1x1.jpg",
-    "4x5": "speed24_29d39b7d_4x5.jpg",
-    "9x16": "speed24_29d39b7d_9x16.jpg"
+    "1x1": "alensa_13fe7c90_1x1.jpg",
+    "4x5": "alensa_13fe7c90_4x5.jpg",
+    "9x16": "alensa_13fe7c90_9x16.jpg"
    }
   },
   {
@@ -397,36 +419,14 @@
    }
   },
   {
-   "n": "Kitchen Living Dining",
-   "cb": "3 %",
-   "cat": "Bolig & have",
+   "n": "Bambustøj.dk",
+   "cb": "6 %",
+   "cat": "Mode",
    "tier": "newest",
    "imgs": {
-    "1x1": "kitchen-living-dining_d336796c_1x1.jpg",
-    "4x5": "kitchen-living-dining_d336796c_4x5.jpg",
-    "9x16": "kitchen-living-dining_d336796c_9x16.jpg"
-   }
-  },
-  {
-   "n": "ÆrøStrandcamping.dk",
-   "cb": "5 %",
-   "cat": "Rejser, hotel & transport",
-   "tier": "newest",
-   "imgs": {
-    "1x1": "aero-strandcamping_ea26f371_1x1.jpg",
-    "4x5": "aero-strandcamping_ea26f371_4x5.jpg",
-    "9x16": "aero-strandcamping_ea26f371_9x16.jpg"
-   }
-  },
-  {
-   "n": "Herslev Bryghus",
-   "cb": "3 %",
-   "cat": "Dagligvarer",
-   "tier": "newest",
-   "imgs": {
-    "1x1": "herslev-bryghus_c4c71de3_1x1.jpg",
-    "4x5": "herslev-bryghus_c4c71de3_4x5.jpg",
-    "9x16": "herslev-bryghus_c4c71de3_9x16.jpg"
+    "1x1": "bambustoj_58c25a02_1x1.jpg",
+    "4x5": "bambustoj_58c25a02_4x5.jpg",
+    "9x16": "bambustoj_58c25a02_9x16.jpg"
    }
   },
   {
@@ -474,36 +474,25 @@
    }
   },
   {
-   "n": "Gourmetshoppen",
-   "cb": "8 %",
+   "n": "Gastrotools",
+   "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "gourmetshoppen_76c8e898_1x1.jpg",
-    "4x5": "gourmetshoppen_76c8e898_4x5.jpg",
-    "9x16": "gourmetshoppen_76c8e898_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
-   "n": "Køge Kafferisteri",
-   "cb": "6 %",
-   "cat": "Dagligvarer",
+   "n": "Kitchen Living Dining",
+   "cb": "3 %",
+   "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "koge-kafferisteri_767bd650_1x1.jpg",
-    "4x5": "koge-kafferisteri_767bd650_4x5.jpg",
-    "9x16": "koge-kafferisteri_767bd650_9x16.jpg"
-   }
-  },
-  {
-   "n": "LEGO",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "lego_e16f83f3_1x1.jpg",
-    "4x5": "lego_e16f83f3_4x5.jpg",
-    "9x16": "lego_e16f83f3_9x16.jpg"
+    "1x1": "kitchen-living-dining_d336796c_1x1.jpg",
+    "4x5": "kitchen-living-dining_d336796c_4x5.jpg",
+    "9x16": "kitchen-living-dining_d336796c_9x16.jpg"
    }
   },
   {
@@ -518,14 +507,25 @@
    }
   },
   {
-   "n": "Mammu",
+   "n": "Luxbaby",
    "cb": "8 %",
-   "cat": "Bolig & have",
+   "cat": "Børn",
    "tier": "catalog",
    "imgs": {
-    "1x1": "mammu_0584f8bb_1x1.jpg",
-    "4x5": "mammu_0584f8bb_4x5.jpg",
-    "9x16": "mammu_0584f8bb_9x16.jpg"
+    "1x1": "luxbaby_4542b35e_1x1.jpg",
+    "4x5": "luxbaby_4542b35e_4x5.jpg",
+    "9x16": "luxbaby_4542b35e_9x16.jpg"
+   }
+  },
+  {
+   "n": "Modekompagniet",
+   "cb": "5 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "modekompagniet_4915a4a5_1x1.jpg",
+    "4x5": "modekompagniet_4915a4a5_4x5.jpg",
+    "9x16": "modekompagniet_4915a4a5_9x16.jpg"
    }
   },
   {
@@ -551,6 +551,17 @@
    }
   },
   {
+   "n": "Proff Turf",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "proff-turf_15e16cd3_1x1.jpg",
+    "4x5": "proff-turf_15e16cd3_4x5.jpg",
+    "9x16": "proff-turf_15e16cd3_9x16.jpg"
+   }
+  },
+  {
    "n": "Selected",
    "cb": "6 %",
    "cat": "Mode",
@@ -573,14 +584,25 @@
    }
   },
   {
-   "n": "Støvsugerbanden",
-   "cb": "5 %",
+   "n": "Speed24",
+   "cb": "3 %",
+   "cat": "Webshop",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "speed24_29d39b7d_1x1.jpg",
+    "4x5": "speed24_29d39b7d_4x5.jpg",
+    "9x16": "speed24_29d39b7d_9x16.jpg"
+   }
+  },
+  {
+   "n": "The Nap",
+   "cb": "8 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "stovsugerbanden_a55cdaa0_1x1.jpg",
-    "4x5": "stovsugerbanden_a55cdaa0_4x5.jpg",
-    "9x16": "stovsugerbanden_a55cdaa0_9x16.jpg"
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
