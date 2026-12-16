@@ -254,17 +254,6 @@
    }
   },
   {
-   "n": "Lounge by Zalando",
-   "cb": "4 %",
-   "cat": "Mode",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "zalando-lounge_8cdf2adc_1x1.jpg",
-    "4x5": "zalando-lounge_8cdf2adc_4x5.jpg",
-    "9x16": "zalando-lounge_8cdf2adc_9x16.jpg"
-   }
-  },
-  {
    "n": "OiSTER",
    "cb": "200 kr",
    "cat": "Services",
@@ -273,6 +262,17 @@
     "1x1": "oister_1a51ba63_1x1.jpg",
     "4x5": "oister_1a51ba63_4x5.jpg",
     "9x16": "oister_1a51ba63_9x16.jpg"
+   }
+  },
+  {
+   "n": "Gastrotools",
+   "cb": "5 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
@@ -452,6 +452,17 @@
    }
   },
   {
+   "n": "CBB Mobil",
+   "cb": "120 kr",
+   "cat": "Services",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "cbb_5a310cab_1x1.jpg",
+    "4x5": "cbb_5a310cab_4x5.jpg",
+    "9x16": "cbb_5a310cab_9x16.jpg"
+   }
+  },
+  {
    "n": "Dyson",
    "cb": "2 %",
    "cat": "Bolig & have",
@@ -474,17 +485,6 @@
    }
   },
   {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
-   }
-  },
-  {
    "n": "Kitchen Living Dining",
    "cb": "3 %",
    "cat": "Bolig & have",
@@ -504,6 +504,17 @@
     "1x1": "lego_e16f83f3_1x1.jpg",
     "4x5": "lego_e16f83f3_4x5.jpg",
     "9x16": "lego_e16f83f3_9x16.jpg"
+   }
+  },
+  {
+   "n": "Lounge by Zalando",
+   "cb": "4 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "zalando-lounge_8cdf2adc_1x1.jpg",
+    "4x5": "zalando-lounge_8cdf2adc_4x5.jpg",
+    "9x16": "zalando-lounge_8cdf2adc_9x16.jpg"
    }
   },
   {
@@ -548,17 +559,6 @@
     "1x1": "pieces_caa23863_1x1.jpg",
     "4x5": "pieces_caa23863_4x5.jpg",
     "9x16": "pieces_caa23863_9x16.jpg"
-   }
-  },
-  {
-   "n": "Scandinavian Outdoor",
-   "cb": "4 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "scandinavian-outdoor_e2ee8bfc_1x1.jpg",
-    "4x5": "scandinavian-outdoor_e2ee8bfc_4x5.jpg",
-    "9x16": "scandinavian-outdoor_e2ee8bfc_9x16.jpg"
    }
   },
   {
