@@ -254,25 +254,25 @@
    }
   },
   {
-   "n": "Gastrotools",
-   "cb": "5 %",
+   "n": "The Nap",
+   "cb": "8 %",
    "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
-   "n": "OiSTER",
-   "cb": "200 kr",
-   "cat": "Services",
+   "n": "Selected",
+   "cb": "6 %",
+   "cat": "Mode",
    "tier": "popular",
    "imgs": {
-    "1x1": "oister_1a51ba63_1x1.jpg",
-    "4x5": "oister_1a51ba63_4x5.jpg",
-    "9x16": "oister_1a51ba63_9x16.jpg"
+    "1x1": "selected_4aba265e_1x1.jpg",
+    "4x5": "selected_4aba265e_4x5.jpg",
+    "9x16": "selected_4aba265e_9x16.jpg"
    }
   },
   {
@@ -507,14 +507,25 @@
    }
   },
   {
-   "n": "Gourmetshoppen",
-   "cb": "8 %",
+   "n": "Gastrotools",
+   "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "gourmetshoppen_76c8e898_1x1.jpg",
-    "4x5": "gourmetshoppen_76c8e898_4x5.jpg",
-    "9x16": "gourmetshoppen_76c8e898_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
+   }
+  },
+  {
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "home-tex-1_70749848_1x1.jpg",
+    "4x5": "home-tex-1_70749848_4x5.jpg",
+    "9x16": "home-tex-1_70749848_9x16.jpg"
    }
   },
   {
@@ -551,6 +562,17 @@
    }
   },
   {
+   "n": "OiSTER",
+   "cb": "200 kr",
+   "cat": "Services",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "oister_1a51ba63_1x1.jpg",
+    "4x5": "oister_1a51ba63_4x5.jpg",
+    "9x16": "oister_1a51ba63_9x16.jpg"
+   }
+  },
+  {
    "n": "Outnorth",
    "cb": "3 %",
    "cat": "Sport & fitness",
@@ -573,17 +595,6 @@
    }
   },
   {
-   "n": "Selected",
-   "cb": "6 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "selected_4aba265e_1x1.jpg",
-    "4x5": "selected_4aba265e_4x5.jpg",
-    "9x16": "selected_4aba265e_9x16.jpg"
-   }
-  },
-  {
    "n": "Sephora",
    "cb": "5 %",
    "cat": "Skønhed & pleje",
@@ -592,17 +603,6 @@
     "1x1": "sephora_16ab3e94_1x1.jpg",
     "4x5": "sephora_16ab3e94_4x5.jpg",
     "9x16": "sephora_16ab3e94_9x16.jpg"
-   }
-  },
-  {
-   "n": "The Nap",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
