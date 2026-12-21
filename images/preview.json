@@ -2,13 +2,13 @@
  "partners": [
   {
    "n": "Zalando Gavekort",
-   "cb": "8 %",
+   "cb": "15 %",
    "cat": "Mode",
    "tier": "highest",
    "imgs": {
-    "1x1": "zalando-gavekort_d94c82ed_1x1.jpg",
-    "4x5": "zalando-gavekort_d94c82ed_4x5.jpg",
-    "9x16": "zalando-gavekort_d94c82ed_9x16.jpg"
+    "1x1": "zalando-gavekort_956ad93e_1x1.jpg",
+    "4x5": "zalando-gavekort_956ad93e_4x5.jpg",
+    "9x16": "zalando-gavekort_956ad93e_9x16.jpg"
    }
   },
   {
@@ -149,9 +149,9 @@
    "cat": "Rejser, hotel & transport",
    "tier": "popular",
    "imgs": {
-    "1x1": "hotelscom_d5bc48aa_1x1.jpg",
-    "4x5": "hotelscom_d5bc48aa_4x5.jpg",
-    "9x16": "hotelscom_d5bc48aa_9x16.jpg"
+    "1x1": "hotelscom_3b507ef5_1x1.jpg",
+    "4x5": "hotelscom_3b507ef5_4x5.jpg",
+    "9x16": "hotelscom_3b507ef5_9x16.jpg"
    }
   },
   {
@@ -160,9 +160,9 @@
    "cat": "Skønhed & pleje",
    "tier": "popular",
    "imgs": {
-    "1x1": "matas_027907f8_1x1.jpg",
-    "4x5": "matas_027907f8_4x5.jpg",
-    "9x16": "matas_027907f8_9x16.jpg"
+    "1x1": "matas_16df8794_1x1.jpg",
+    "4x5": "matas_16df8794_4x5.jpg",
+    "9x16": "matas_16df8794_9x16.jpg"
    }
   },
   {
@@ -210,17 +210,6 @@
    }
   },
   {
-   "n": "Sony.dk",
-   "cb": "3 %",
-   "cat": "Elektronik",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "sony_0a80d6ac_1x1.jpg",
-    "4x5": "sony_0a80d6ac_4x5.jpg",
-    "9x16": "sony_0a80d6ac_9x16.jpg"
-   }
-  },
-  {
    "n": "Intersport",
    "cb": "2 %",
    "cat": "Sport & fitness",
@@ -229,17 +218,6 @@
     "1x1": "intersport_632767b2_1x1.jpg",
     "4x5": "intersport_632767b2_4x5.jpg",
     "9x16": "intersport_632767b2_9x16.jpg"
-   }
-  },
-  {
-   "n": "Stelton.com",
-   "cb": "10 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "stelton_9793834e_1x1.jpg",
-    "4x5": "stelton_9793834e_4x5.jpg",
-    "9x16": "stelton_9793834e_9x16.jpg"
    }
   },
   {
@@ -254,36 +232,58 @@
    }
   },
   {
-   "n": "eesy mobil",
+   "n": "LEGO",
+   "cb": "5 %",
+   "cat": "Børn",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "lego_f78be0b0_1x1.jpg",
+    "4x5": "lego_f78be0b0_4x5.jpg",
+    "9x16": "lego_f78be0b0_9x16.jpg"
+   }
+  },
+  {
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
+   }
+  },
+  {
+   "n": "Gastrotools",
+   "cb": "5 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
+   }
+  },
+  {
+   "n": "OiSTER",
    "cb": "200 kr",
    "cat": "Services",
    "tier": "popular",
    "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "oister_1a51ba63_1x1.jpg",
+    "4x5": "oister_1a51ba63_4x5.jpg",
+    "9x16": "oister_1a51ba63_9x16.jpg"
    }
   },
   {
-   "n": "The Nap",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
-   }
-  },
-  {
-   "n": "Aarstiderne måltidskasser",
-   "cb": "100 kr",
-   "cat": "Dagligvarer",
+   "n": "Noisy May",
+   "cb": "3 %",
+   "cat": "Mode",
    "tier": "newest",
    "imgs": {
-    "1x1": "aarstiderne-maltidskasser_7fa4ca6c_1x1.jpg",
-    "4x5": "aarstiderne-maltidskasser_7fa4ca6c_4x5.jpg",
-    "9x16": "aarstiderne-maltidskasser_7fa4ca6c_9x16.jpg"
+    "1x1": "noisy-may_534b7c22_1x1.jpg",
+    "4x5": "noisy-may_534b7c22_4x5.jpg",
+    "9x16": "noisy-may_534b7c22_9x16.jpg"
    }
   },
   {
@@ -298,14 +298,14 @@
    }
   },
   {
-   "n": "Smartscan",
-   "cb": "8 %",
-   "cat": "Elektronik",
+   "n": "Aarstiderne måltidskasser",
+   "cb": "100 kr",
+   "cat": "Dagligvarer",
    "tier": "newest",
    "imgs": {
-    "1x1": "smartscan_07b7db56_1x1.jpg",
-    "4x5": "smartscan_07b7db56_4x5.jpg",
-    "9x16": "smartscan_07b7db56_9x16.jpg"
+    "1x1": "aarstiderne-maltidskasser_7fa4ca6c_1x1.jpg",
+    "4x5": "aarstiderne-maltidskasser_7fa4ca6c_4x5.jpg",
+    "9x16": "aarstiderne-maltidskasser_7fa4ca6c_9x16.jpg"
    }
   },
   {
@@ -320,14 +320,14 @@
    }
   },
   {
-   "n": "Laguioleshop.dk",
-   "cb": "4 %",
-   "cat": "Bolig & have",
+   "n": "Smartscan",
+   "cb": "8 %",
+   "cat": "Elektronik",
    "tier": "newest",
    "imgs": {
-    "1x1": "laguioleshopdk_b500dd36_1x1.jpg",
-    "4x5": "laguioleshopdk_b500dd36_4x5.jpg",
-    "9x16": "laguioleshopdk_b500dd36_9x16.jpg"
+    "1x1": "smartscan_07b7db56_1x1.jpg",
+    "4x5": "smartscan_07b7db56_4x5.jpg",
+    "9x16": "smartscan_07b7db56_9x16.jpg"
    }
   },
   {
@@ -342,14 +342,14 @@
    }
   },
   {
-   "n": "Min Støvsuger",
-   "cb": "5 %",
+   "n": "Laguioleshop.dk",
+   "cb": "4 %",
    "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "min-stovsuger_01ad3981_1x1.jpg",
-    "4x5": "min-stovsuger_01ad3981_4x5.jpg",
-    "9x16": "min-stovsuger_01ad3981_9x16.jpg"
+    "1x1": "laguioleshopdk_b500dd36_1x1.jpg",
+    "4x5": "laguioleshopdk_b500dd36_4x5.jpg",
+    "9x16": "laguioleshopdk_b500dd36_9x16.jpg"
    }
   },
   {
@@ -364,14 +364,14 @@
    }
   },
   {
-   "n": "Housezone",
+   "n": "Min Støvsuger",
    "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "housezone_251e990b_1x1.jpg",
-    "4x5": "housezone_251e990b_4x5.jpg",
-    "9x16": "housezone_251e990b_9x16.jpg"
+    "1x1": "min-stovsuger_01ad3981_1x1.jpg",
+    "4x5": "min-stovsuger_01ad3981_4x5.jpg",
+    "9x16": "min-stovsuger_01ad3981_9x16.jpg"
    }
   },
   {
@@ -386,14 +386,14 @@
    }
   },
   {
-   "n": "Kitcho",
-   "cb": "6 %",
+   "n": "Housezone",
+   "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "kitcho_ac24ad97_1x1.jpg",
-    "4x5": "kitcho_ac24ad97_4x5.jpg",
-    "9x16": "kitcho_ac24ad97_9x16.jpg"
+    "1x1": "housezone_251e990b_1x1.jpg",
+    "4x5": "housezone_251e990b_4x5.jpg",
+    "9x16": "housezone_251e990b_9x16.jpg"
    }
   },
   {
@@ -408,14 +408,14 @@
    }
   },
   {
-   "n": "Daily Living",
+   "n": "Kitcho",
    "cb": "6 %",
    "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "daily-living_73c094c0_1x1.jpg",
-    "4x5": "daily-living_73c094c0_4x5.jpg",
-    "9x16": "daily-living_73c094c0_9x16.jpg"
+    "1x1": "kitcho_ac24ad97_1x1.jpg",
+    "4x5": "kitcho_ac24ad97_4x5.jpg",
+    "9x16": "kitcho_ac24ad97_9x16.jpg"
    }
   },
   {
@@ -430,14 +430,14 @@
    }
   },
   {
-   "n": "EasyGardin",
-   "cb": "5 %",
+   "n": "Daily Living",
+   "cb": "6 %",
    "cat": "Bolig & have",
    "tier": "newest",
    "imgs": {
-    "1x1": "easygardin_f37a9fac_1x1.jpg",
-    "4x5": "easygardin_f37a9fac_4x5.jpg",
-    "9x16": "easygardin_f37a9fac_9x16.jpg"
+    "1x1": "daily-living_73c094c0_1x1.jpg",
+    "4x5": "daily-living_73c094c0_4x5.jpg",
+    "9x16": "daily-living_73c094c0_9x16.jpg"
    }
   },
   {
@@ -457,9 +457,9 @@
    "cat": "Skønhed & pleje",
    "tier": "catalog",
    "imgs": {
-    "1x1": "apopro_d645d068_1x1.jpg",
-    "4x5": "apopro_d645d068_4x5.jpg",
-    "9x16": "apopro_d645d068_9x16.jpg"
+    "1x1": "apopro_59bc84cf_1x1.jpg",
+    "4x5": "apopro_59bc84cf_4x5.jpg",
+    "9x16": "apopro_59bc84cf_9x16.jpg"
    }
   },
   {
@@ -468,9 +468,9 @@
    "cat": "Børn",
    "tier": "catalog",
    "imgs": {
-    "1x1": "babysam_3beef881_1x1.jpg",
-    "4x5": "babysam_3beef881_4x5.jpg",
-    "9x16": "babysam_3beef881_9x16.jpg"
+    "1x1": "babysam_820adabb_1x1.jpg",
+    "4x5": "babysam_820adabb_4x5.jpg",
+    "9x16": "babysam_820adabb_9x16.jpg"
    }
   },
   {
@@ -496,36 +496,25 @@
    }
   },
   {
-   "n": "Gastrotools",
+   "n": "EasyGardin",
    "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
+    "1x1": "easygardin_f37a9fac_1x1.jpg",
+    "4x5": "easygardin_f37a9fac_4x5.jpg",
+    "9x16": "easygardin_f37a9fac_9x16.jpg"
    }
   },
   {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
    "tier": "catalog",
    "imgs": {
-    "1x1": "home-tex-1_70749848_1x1.jpg",
-    "4x5": "home-tex-1_70749848_4x5.jpg",
-    "9x16": "home-tex-1_70749848_9x16.jpg"
-   }
-  },
-  {
-   "n": "LEGO",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "lego_e16f83f3_1x1.jpg",
-    "4x5": "lego_e16f83f3_4x5.jpg",
-    "9x16": "lego_e16f83f3_9x16.jpg"
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
    }
   },
   {
@@ -540,25 +529,14 @@
    }
   },
   {
-   "n": "Modekompagniet",
+   "n": "Motatos",
    "cb": "5 %",
-   "cat": "Mode",
+   "cat": "Dagligvarer",
    "tier": "catalog",
    "imgs": {
-    "1x1": "modekompagniet_4915a4a5_1x1.jpg",
-    "4x5": "modekompagniet_4915a4a5_4x5.jpg",
-    "9x16": "modekompagniet_4915a4a5_9x16.jpg"
-   }
-  },
-  {
-   "n": "OiSTER",
-   "cb": "200 kr",
-   "cat": "Services",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "oister_1a51ba63_1x1.jpg",
-    "4x5": "oister_1a51ba63_4x5.jpg",
-    "9x16": "oister_1a51ba63_9x16.jpg"
+    "1x1": "motatos_d57f6153_1x1.jpg",
+    "4x5": "motatos_d57f6153_4x5.jpg",
+    "9x16": "motatos_d57f6153_9x16.jpg"
    }
   },
   {
@@ -567,31 +545,20 @@
    "cat": "Sport & fitness",
    "tier": "catalog",
    "imgs": {
-    "1x1": "outnorth_a8c64eae_1x1.jpg",
-    "4x5": "outnorth_a8c64eae_4x5.jpg",
-    "9x16": "outnorth_a8c64eae_9x16.jpg"
+    "1x1": "outnorth_d8ddba1a_1x1.jpg",
+    "4x5": "outnorth_d8ddba1a_4x5.jpg",
+    "9x16": "outnorth_d8ddba1a_9x16.jpg"
    }
   },
   {
    "n": "Pieces",
-   "cb": "6 %",
+   "cb": "5 %",
    "cat": "Mode",
    "tier": "catalog",
    "imgs": {
-    "1x1": "pieces_caa23863_1x1.jpg",
-    "4x5": "pieces_caa23863_4x5.jpg",
-    "9x16": "pieces_caa23863_9x16.jpg"
-   }
-  },
-  {
-   "n": "Selected",
-   "cb": "6 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "selected_4aba265e_1x1.jpg",
-    "4x5": "selected_4aba265e_4x5.jpg",
-    "9x16": "selected_4aba265e_9x16.jpg"
+    "1x1": "pieces_0ca680c0_1x1.jpg",
+    "4x5": "pieces_0ca680c0_4x5.jpg",
+    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
@@ -603,6 +570,17 @@
     "1x1": "sephora_16ab3e94_1x1.jpg",
     "4x5": "sephora_16ab3e94_4x5.jpg",
     "9x16": "sephora_16ab3e94_9x16.jpg"
+   }
+  },
+  {
+   "n": "The Nap",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
