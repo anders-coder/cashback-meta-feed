@@ -221,47 +221,14 @@
    }
   },
   {
-   "n": "The Nap",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
-   }
-  },
-  {
-   "n": "BabySam",
+   "n": "LEGO",
    "cb": "5 %",
    "cat": "Børn",
    "tier": "popular",
    "imgs": {
-    "1x1": "babysam_820adabb_1x1.jpg",
-    "4x5": "babysam_820adabb_4x5.jpg",
-    "9x16": "babysam_820adabb_9x16.jpg"
-   }
-  },
-  {
-   "n": "Apopro",
-   "cb": "4 %",
-   "cat": "Skønhed & pleje",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "apopro_59bc84cf_1x1.jpg",
-    "4x5": "apopro_59bc84cf_4x5.jpg",
-    "9x16": "apopro_59bc84cf_9x16.jpg"
-   }
-  },
-  {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
+    "1x1": "lego_f78be0b0_1x1.jpg",
+    "4x5": "lego_f78be0b0_4x5.jpg",
+    "9x16": "lego_f78be0b0_9x16.jpg"
    }
   },
   {
@@ -273,6 +240,39 @@
     "1x1": "dyson_8e1368c6_1x1.jpg",
     "4x5": "dyson_8e1368c6_4x5.jpg",
     "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
+   "n": "Outnorth",
+   "cb": "3 %",
+   "cat": "Sport & fitness",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "outnorth_d8ddba1a_1x1.jpg",
+    "4x5": "outnorth_d8ddba1a_4x5.jpg",
+    "9x16": "outnorth_d8ddba1a_9x16.jpg"
+   }
+  },
+  {
+   "n": "Sephora",
+   "cb": "5 %",
+   "cat": "Skønhed & pleje",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "sephora_16ab3e94_1x1.jpg",
+    "4x5": "sephora_16ab3e94_4x5.jpg",
+    "9x16": "sephora_16ab3e94_9x16.jpg"
+   }
+  },
+  {
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
    }
   },
   {
@@ -441,17 +441,6 @@
    }
   },
   {
-   "n": "Adidas",
-   "cb": "3 %",
-   "cat": "Sport & fitness",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "adidas_47316586_1x1.jpg",
-    "4x5": "adidas_47316586_4x5.jpg",
-    "9x16": "adidas_47316586_9x16.jpg"
-   }
-  },
-  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -460,6 +449,28 @@
     "1x1": "alensa_13fe7c90_1x1.jpg",
     "4x5": "alensa_13fe7c90_4x5.jpg",
     "9x16": "alensa_13fe7c90_9x16.jpg"
+   }
+  },
+  {
+   "n": "Apopro",
+   "cb": "4 %",
+   "cat": "Skønhed & pleje",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "apopro_59bc84cf_1x1.jpg",
+    "4x5": "apopro_59bc84cf_4x5.jpg",
+    "9x16": "apopro_59bc84cf_9x16.jpg"
+   }
+  },
+  {
+   "n": "BabySam",
+   "cb": "5 %",
+   "cat": "Børn",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "babysam_820adabb_1x1.jpg",
+    "4x5": "babysam_820adabb_4x5.jpg",
+    "9x16": "babysam_820adabb_9x16.jpg"
    }
   },
   {
@@ -507,17 +518,6 @@
    }
   },
   {
-   "n": "LEGO",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "lego_f78be0b0_1x1.jpg",
-    "4x5": "lego_f78be0b0_4x5.jpg",
-    "9x16": "lego_f78be0b0_9x16.jpg"
-   }
-  },
-  {
    "n": "Lounge by Zalando",
    "cb": "4 %",
    "cat": "Mode",
@@ -540,17 +540,6 @@
    }
   },
   {
-   "n": "Outnorth",
-   "cb": "3 %",
-   "cat": "Sport & fitness",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "outnorth_d8ddba1a_1x1.jpg",
-    "4x5": "outnorth_d8ddba1a_4x5.jpg",
-    "9x16": "outnorth_d8ddba1a_9x16.jpg"
-   }
-  },
-  {
    "n": "Pieces",
    "cb": "5 %",
    "cat": "Mode",
@@ -562,14 +551,25 @@
    }
   },
   {
-   "n": "Sephora",
+   "n": "Støvsugerbanden",
    "cb": "5 %",
-   "cat": "Skønhed & pleje",
+   "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "sephora_16ab3e94_1x1.jpg",
-    "4x5": "sephora_16ab3e94_4x5.jpg",
-    "9x16": "sephora_16ab3e94_9x16.jpg"
+    "1x1": "stovsugerbanden_a55cdaa0_1x1.jpg",
+    "4x5": "stovsugerbanden_a55cdaa0_4x5.jpg",
+    "9x16": "stovsugerbanden_a55cdaa0_9x16.jpg"
+   }
+  },
+  {
+   "n": "The Nap",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
    }
   },
   {
