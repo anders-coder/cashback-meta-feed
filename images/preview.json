@@ -232,25 +232,25 @@
    }
   },
   {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
+   "n": "Apopro",
+   "cb": "4 %",
+   "cat": "Skønhed & pleje",
    "tier": "popular",
    "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "apopro_59bc84cf_1x1.jpg",
+    "4x5": "apopro_59bc84cf_4x5.jpg",
+    "9x16": "apopro_59bc84cf_9x16.jpg"
    }
   },
   {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
+   "n": "Pieces",
+   "cb": "5 %",
+   "cat": "Mode",
    "tier": "popular",
    "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
+    "1x1": "pieces_0ca680c0_1x1.jpg",
+    "4x5": "pieces_0ca680c0_4x5.jpg",
+    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
@@ -441,6 +441,17 @@
    }
   },
   {
+   "n": "Albert",
+   "cb": "70 kr",
+   "cat": "Oplevelser & underholdning",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "albert_555aee06_1x1.jpg",
+    "4x5": "albert_555aee06_4x5.jpg",
+    "9x16": "albert_555aee06_9x16.jpg"
+   }
+  },
+  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -449,17 +460,6 @@
     "1x1": "alensa_13fe7c90_1x1.jpg",
     "4x5": "alensa_13fe7c90_4x5.jpg",
     "9x16": "alensa_13fe7c90_9x16.jpg"
-   }
-  },
-  {
-   "n": "Apopro",
-   "cb": "4 %",
-   "cat": "Skønhed & pleje",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "apopro_59bc84cf_1x1.jpg",
-    "4x5": "apopro_59bc84cf_4x5.jpg",
-    "9x16": "apopro_59bc84cf_9x16.jpg"
    }
   },
   {
@@ -493,6 +493,28 @@
     "1x1": "easygardin_f37a9fac_1x1.jpg",
     "4x5": "easygardin_f37a9fac_4x5.jpg",
     "9x16": "easygardin_f37a9fac_9x16.jpg"
+   }
+  },
+  {
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+   }
+  },
+  {
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
    }
   },
   {
@@ -537,28 +559,6 @@
     "1x1": "outnorth_d8ddba1a_1x1.jpg",
     "4x5": "outnorth_d8ddba1a_4x5.jpg",
     "9x16": "outnorth_d8ddba1a_9x16.jpg"
-   }
-  },
-  {
-   "n": "Pieces",
-   "cb": "5 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "pieces_0ca680c0_1x1.jpg",
-    "4x5": "pieces_0ca680c0_4x5.jpg",
-    "9x16": "pieces_0ca680c0_9x16.jpg"
-   }
-  },
-  {
-   "n": "Polax",
-   "cb": "7 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "ploax_d26c37ee_1x1.jpg",
-    "4x5": "ploax_d26c37ee_4x5.jpg",
-    "9x16": "ploax_d26c37ee_9x16.jpg"
    }
   },
   {
