@@ -243,6 +243,28 @@
    }
   },
   {
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+   }
+  },
+  {
+   "n": "Viaplay",
+   "cb": "60 kr",
+   "cat": "Services",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "viaplay_890ff5f9_1x1.jpg",
+    "4x5": "viaplay_890ff5f9_4x5.jpg",
+    "9x16": "viaplay_890ff5f9_9x16.jpg"
+   }
+  },
+  {
    "n": "Pieces",
    "cb": "5 %",
    "cat": "Mode",
@@ -251,28 +273,6 @@
     "1x1": "pieces_0ca680c0_1x1.jpg",
     "4x5": "pieces_0ca680c0_4x5.jpg",
     "9x16": "pieces_0ca680c0_9x16.jpg"
-   }
-  },
-  {
-   "n": "Dyson",
-   "cb": "2 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
-   }
-  },
-  {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
@@ -441,17 +441,6 @@
    }
   },
   {
-   "n": "Albert",
-   "cb": "70 kr",
-   "cat": "Oplevelser & underholdning",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "albert_555aee06_1x1.jpg",
-    "4x5": "albert_555aee06_4x5.jpg",
-    "9x16": "albert_555aee06_9x16.jpg"
-   }
-  },
-  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -485,6 +474,17 @@
    }
   },
   {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
    "n": "EasyGardin",
    "cb": "5 %",
    "cat": "Bolig & have",
@@ -496,14 +496,14 @@
    }
   },
   {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
+   "n": "Gastrotools",
+   "cb": "5 %",
+   "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
@@ -584,14 +584,14 @@
    }
   },
   {
-   "n": "Viaplay",
-   "cb": "60 kr",
-   "cat": "Services",
+   "n": "TUI Oplevelser",
+   "cb": "4 %",
+   "cat": "Rejser, hotel & transport",
    "tier": "catalog",
    "imgs": {
-    "1x1": "viaplay_890ff5f9_1x1.jpg",
-    "4x5": "viaplay_890ff5f9_4x5.jpg",
-    "9x16": "viaplay_890ff5f9_9x16.jpg"
+    "1x1": "tui-oplevelser_0052b041_1x1.jpg",
+    "4x5": "tui-oplevelser_0052b041_4x5.jpg",
+    "9x16": "tui-oplevelser_0052b041_9x16.jpg"
    }
   }
  ],
