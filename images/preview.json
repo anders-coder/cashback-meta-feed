@@ -232,47 +232,47 @@
    }
   },
   {
-   "n": "Apopro",
-   "cb": "4 %",
-   "cat": "Skønhed & pleje",
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "apopro_59bc84cf_1x1.jpg",
-    "4x5": "apopro_59bc84cf_4x5.jpg",
-    "9x16": "apopro_59bc84cf_9x16.jpg"
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
    }
   },
   {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
-   }
-  },
-  {
-   "n": "Viaplay",
-   "cb": "60 kr",
-   "cat": "Services",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "viaplay_890ff5f9_1x1.jpg",
-    "4x5": "viaplay_890ff5f9_4x5.jpg",
-    "9x16": "viaplay_890ff5f9_9x16.jpg"
-   }
-  },
-  {
-   "n": "Pieces",
+   "n": "Gastrotools",
    "cb": "5 %",
-   "cat": "Mode",
+   "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "pieces_0ca680c0_1x1.jpg",
-    "4x5": "pieces_0ca680c0_4x5.jpg",
-    "9x16": "pieces_0ca680c0_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
+   }
+  },
+  {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
+   "n": "LEGO",
+   "cb": "5 %",
+   "cat": "Børn",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "lego_f78be0b0_1x1.jpg",
+    "4x5": "lego_f78be0b0_4x5.jpg",
+    "9x16": "lego_f78be0b0_9x16.jpg"
    }
   },
   {
@@ -452,6 +452,17 @@
    }
   },
   {
+   "n": "Apopro",
+   "cb": "4 %",
+   "cat": "Skønhed & pleje",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "apopro_59bc84cf_1x1.jpg",
+    "4x5": "apopro_59bc84cf_4x5.jpg",
+    "9x16": "apopro_59bc84cf_9x16.jpg"
+   }
+  },
+  {
    "n": "BabySam",
    "cb": "5 %",
    "cat": "Børn",
@@ -474,17 +485,6 @@
    }
   },
   {
-   "n": "Dyson",
-   "cb": "2 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
-   }
-  },
-  {
    "n": "EasyGardin",
    "cb": "5 %",
    "cat": "Bolig & have",
@@ -496,36 +496,14 @@
    }
   },
   {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
    "tier": "catalog",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
-   }
-  },
-  {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
-   }
-  },
-  {
-   "n": "LEGO",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "lego_f78be0b0_1x1.jpg",
-    "4x5": "lego_f78be0b0_4x5.jpg",
-    "9x16": "lego_f78be0b0_9x16.jpg"
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
    }
   },
   {
@@ -562,6 +540,17 @@
    }
   },
   {
+   "n": "Pieces",
+   "cb": "5 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "pieces_0ca680c0_1x1.jpg",
+    "4x5": "pieces_0ca680c0_4x5.jpg",
+    "9x16": "pieces_0ca680c0_9x16.jpg"
+   }
+  },
+  {
    "n": "Sephora",
    "cb": "5 %",
    "cat": "Skønhed & pleje",
@@ -584,14 +573,14 @@
    }
   },
   {
-   "n": "TUI Oplevelser",
-   "cb": "4 %",
-   "cat": "Rejser, hotel & transport",
+   "n": "Viaplay",
+   "cb": "60 kr",
+   "cat": "Services",
    "tier": "catalog",
    "imgs": {
-    "1x1": "tui-oplevelser_0052b041_1x1.jpg",
-    "4x5": "tui-oplevelser_0052b041_4x5.jpg",
-    "9x16": "tui-oplevelser_0052b041_9x16.jpg"
+    "1x1": "viaplay_890ff5f9_1x1.jpg",
+    "4x5": "viaplay_890ff5f9_4x5.jpg",
+    "9x16": "viaplay_890ff5f9_9x16.jpg"
    }
   }
  ],
