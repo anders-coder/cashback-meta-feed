@@ -34,28 +34,6 @@
    }
   },
   {
-   "n": "CopenhagenPure",
-   "cb": "15 %",
-   "cat": "Bolig & have",
-   "tier": "highest",
-   "imgs": {
-    "1x1": "copenhagenpure_b83e3668_1x1.jpg",
-    "4x5": "copenhagenpure_b83e3668_4x5.jpg",
-    "9x16": "copenhagenpure_b83e3668_9x16.jpg"
-   }
-  },
-  {
-   "n": "Lauridsen Vine",
-   "cb": "12 %",
-   "cat": "Dagligvarer",
-   "tier": "highest",
-   "imgs": {
-    "1x1": "lauridsen-vine_89ef2258_1x1.jpg",
-    "4x5": "lauridsen-vine_89ef2258_4x5.jpg",
-    "9x16": "lauridsen-vine_89ef2258_9x16.jpg"
-   }
-  },
-  {
    "n": "Care Copenhagen",
    "cb": "12 %",
    "cat": "Skønhed & pleje",
@@ -144,6 +122,28 @@
    }
   },
   {
+   "n": "Anodyne",
+   "cb": "10 %",
+   "cat": "Skønhed & pleje",
+   "tier": "highest",
+   "imgs": {
+    "1x1": "anodyne_b6f355db_1x1.jpg",
+    "4x5": "anodyne_b6f355db_4x5.jpg",
+    "9x16": "anodyne_b6f355db_9x16.jpg"
+   }
+  },
+  {
+   "n": "Xplora",
+   "cb": "9 %",
+   "cat": "Børn",
+   "tier": "highest",
+   "imgs": {
+    "1x1": "xplora_c7918086_1x1.jpg",
+    "4x5": "xplora_c7918086_4x5.jpg",
+    "9x16": "xplora_c7918086_9x16.jpg"
+   }
+  },
+  {
    "n": "Hotels.com",
    "cb": "6 %",
    "cat": "Rejser, hotel & transport",
@@ -155,6 +155,17 @@
    }
   },
   {
+   "n": "Synoptik.dk",
+   "cb": "5 %",
+   "cat": "Optiker",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "synoptik_72ec4d94_1x1.jpg",
+    "4x5": "synoptik_72ec4d94_4x5.jpg",
+    "9x16": "synoptik_72ec4d94_9x16.jpg"
+   }
+  },
+  {
    "n": "Matas",
    "cb": "5 %",
    "cat": "Skønhed & pleje",
@@ -163,17 +174,6 @@
     "1x1": "matas_16df8794_1x1.jpg",
     "4x5": "matas_16df8794_4x5.jpg",
     "9x16": "matas_16df8794_9x16.jpg"
-   }
-  },
-  {
-   "n": "GO DREAM",
-   "cb": "5 %",
-   "cat": "Oplevelser & underholdning",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "go-dream_a1b9cc95_1x1.jpg",
-    "4x5": "go-dream_a1b9cc95_4x5.jpg",
-    "9x16": "go-dream_a1b9cc95_9x16.jpg"
    }
   },
   {
@@ -210,6 +210,17 @@
    }
   },
   {
+   "n": "Sony.dk",
+   "cb": "3 %",
+   "cat": "Elektronik",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "sony_0a80d6ac_1x1.jpg",
+    "4x5": "sony_0a80d6ac_4x5.jpg",
+    "9x16": "sony_0a80d6ac_9x16.jpg"
+   }
+  },
+  {
    "n": "Intersport",
    "cb": "2 %",
    "cat": "Sport & fitness",
@@ -232,47 +243,58 @@
    }
   },
   {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
-   }
-  },
-  {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
-   }
-  },
-  {
-   "n": "Dyson",
-   "cb": "2 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
-   }
-  },
-  {
-   "n": "LEGO",
+   "n": "BabySam",
    "cb": "5 %",
    "cat": "Børn",
    "tier": "popular",
    "imgs": {
-    "1x1": "lego_f78be0b0_1x1.jpg",
-    "4x5": "lego_f78be0b0_4x5.jpg",
-    "9x16": "lego_f78be0b0_9x16.jpg"
+    "1x1": "babysam_820adabb_1x1.jpg",
+    "4x5": "babysam_820adabb_4x5.jpg",
+    "9x16": "babysam_820adabb_9x16.jpg"
+   }
+  },
+  {
+   "n": "Outnorth",
+   "cb": "3 %",
+   "cat": "Sport & fitness",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "outnorth_d8ddba1a_1x1.jpg",
+    "4x5": "outnorth_d8ddba1a_4x5.jpg",
+    "9x16": "outnorth_d8ddba1a_9x16.jpg"
+   }
+  },
+  {
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+   }
+  },
+  {
+   "n": "Disney+",
+   "cb": "100 kr",
+   "cat": "Oplevelser & underholdning",
+   "tier": "newest",
+   "imgs": {
+    "1x1": "disney_22a5703a_1x1.jpg",
+    "4x5": "disney_22a5703a_4x5.jpg",
+    "9x16": "disney_22a5703a_9x16.jpg"
+   }
+  },
+  {
+   "n": "Shell Recharge",
+   "cb": "1 %",
+   "cat": "Alt til bilen",
+   "tier": "newest",
+   "imgs": {
+    "1x1": "shell_09f8287b_1x1.jpg",
+    "4x5": "shell_09f8287b_4x5.jpg",
+    "9x16": "shell_09f8287b_9x16.jpg"
    }
   },
   {
@@ -419,28 +441,6 @@
    }
   },
   {
-   "n": "Easyclean.dk",
-   "cb": "10 %",
-   "cat": "Bolig & have",
-   "tier": "newest",
-   "imgs": {
-    "1x1": "easyclean_6b499efc_1x1.jpg",
-    "4x5": "easyclean_6b499efc_4x5.jpg",
-    "9x16": "easyclean_6b499efc_9x16.jpg"
-   }
-  },
-  {
-   "n": "Daily Living",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "newest",
-   "imgs": {
-    "1x1": "daily-living_73c094c0_1x1.jpg",
-    "4x5": "daily-living_73c094c0_4x5.jpg",
-    "9x16": "daily-living_73c094c0_9x16.jpg"
-   }
-  },
-  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -463,17 +463,6 @@
    }
   },
   {
-   "n": "BabySam",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "babysam_820adabb_1x1.jpg",
-    "4x5": "babysam_820adabb_4x5.jpg",
-    "9x16": "babysam_820adabb_9x16.jpg"
-   }
-  },
-  {
    "n": "Bambustøj.dk",
    "cb": "6 %",
    "cat": "Mode",
@@ -485,25 +474,58 @@
    }
   },
   {
-   "n": "EasyGardin",
+   "n": "Daily Living",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "daily-living_73c094c0_1x1.jpg",
+    "4x5": "daily-living_73c094c0_4x5.jpg",
+    "9x16": "daily-living_73c094c0_9x16.jpg"
+   }
+  },
+  {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
+   "n": "Gastrotools",
    "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "easygardin_f37a9fac_1x1.jpg",
-    "4x5": "easygardin_f37a9fac_4x5.jpg",
-    "9x16": "easygardin_f37a9fac_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
-   "n": "eesy mobil",
-   "cb": "200 kr",
-   "cat": "Services",
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
    "tier": "catalog",
    "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
+   }
+  },
+  {
+   "n": "LEGO",
+   "cb": "5 %",
+   "cat": "Børn",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "lego_f78be0b0_1x1.jpg",
+    "4x5": "lego_f78be0b0_4x5.jpg",
+    "9x16": "lego_f78be0b0_9x16.jpg"
    }
   },
   {
@@ -526,17 +548,6 @@
     "1x1": "oister_1a51ba63_1x1.jpg",
     "4x5": "oister_1a51ba63_4x5.jpg",
     "9x16": "oister_1a51ba63_9x16.jpg"
-   }
-  },
-  {
-   "n": "Outnorth",
-   "cb": "3 %",
-   "cat": "Sport & fitness",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "outnorth_d8ddba1a_1x1.jpg",
-    "4x5": "outnorth_d8ddba1a_4x5.jpg",
-    "9x16": "outnorth_d8ddba1a_9x16.jpg"
    }
   },
   {
