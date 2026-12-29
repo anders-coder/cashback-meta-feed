@@ -189,13 +189,13 @@
   },
   {
    "n": "Saxo Boghandel",
-   "cb": "3 %",
+   "cb": "2 %",
    "cat": "Services",
    "tier": "popular",
    "imgs": {
-    "1x1": "saxo-boghandel_25804912_1x1.jpg",
-    "4x5": "saxo-boghandel_25804912_4x5.jpg",
-    "9x16": "saxo-boghandel_25804912_9x16.jpg"
+    "1x1": "saxo-boghandel_e691f213_1x1.jpg",
+    "4x5": "saxo-boghandel_e691f213_4x5.jpg",
+    "9x16": "saxo-boghandel_e691f213_9x16.jpg"
    }
   },
   {
@@ -243,47 +243,47 @@
    }
   },
   {
-   "n": "BabySam",
-   "cb": "5 %",
-   "cat": "Børn",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "babysam_820adabb_1x1.jpg",
-    "4x5": "babysam_820adabb_4x5.jpg",
-    "9x16": "babysam_820adabb_9x16.jpg"
-   }
-  },
-  {
-   "n": "Outnorth",
-   "cb": "3 %",
-   "cat": "Sport & fitness",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "outnorth_d8ddba1a_1x1.jpg",
-    "4x5": "outnorth_d8ddba1a_4x5.jpg",
-    "9x16": "outnorth_d8ddba1a_9x16.jpg"
-   }
-  },
-  {
-   "n": "eesy mobil",
-   "cb": "200 kr",
+   "n": "Viaplay",
+   "cb": "60 kr",
    "cat": "Services",
    "tier": "popular",
    "imgs": {
-    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
-    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
-    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
+    "1x1": "viaplay_890ff5f9_1x1.jpg",
+    "4x5": "viaplay_890ff5f9_4x5.jpg",
+    "9x16": "viaplay_890ff5f9_9x16.jpg"
    }
   },
   {
-   "n": "Disney+",
-   "cb": "100 kr",
-   "cat": "Oplevelser & underholdning",
+   "n": "The Nap",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
+   }
+  },
+  {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
+   "n": "Det Faglige Hus",
+   "cb": "500 kr",
+   "cat": "Services",
    "tier": "newest",
    "imgs": {
-    "1x1": "disney_22a5703a_1x1.jpg",
-    "4x5": "disney_22a5703a_4x5.jpg",
-    "9x16": "disney_22a5703a_9x16.jpg"
+    "1x1": "det-faglige-hus_5dd497da_1x1.jpg",
+    "4x5": "det-faglige-hus_5dd497da_4x5.jpg",
+    "9x16": "det-faglige-hus_5dd497da_9x16.jpg"
    }
   },
   {
@@ -463,6 +463,17 @@
    }
   },
   {
+   "n": "BabySam",
+   "cb": "5 %",
+   "cat": "Børn",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "babysam_820adabb_1x1.jpg",
+    "4x5": "babysam_820adabb_4x5.jpg",
+    "9x16": "babysam_820adabb_9x16.jpg"
+   }
+  },
+  {
    "n": "Bambustøj.dk",
    "cb": "6 %",
    "cat": "Mode",
@@ -471,6 +482,17 @@
     "1x1": "bambustoj_58c25a02_1x1.jpg",
     "4x5": "bambustoj_58c25a02_4x5.jpg",
     "9x16": "bambustoj_58c25a02_9x16.jpg"
+   }
+  },
+  {
+   "n": "Blue Glass",
+   "cb": "8 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "blue-glass_35dab11f_1x1.jpg",
+    "4x5": "blue-glass_35dab11f_4x5.jpg",
+    "9x16": "blue-glass_35dab11f_9x16.jpg"
    }
   },
   {
@@ -485,14 +507,14 @@
    }
   },
   {
-   "n": "Dyson",
-   "cb": "2 %",
-   "cat": "Bolig & have",
+   "n": "eesy mobil",
+   "cb": "200 kr",
+   "cat": "Services",
    "tier": "catalog",
    "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
+    "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
+    "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
+    "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
    }
   },
   {
@@ -551,6 +573,17 @@
    }
   },
   {
+   "n": "Outnorth",
+   "cb": "3 %",
+   "cat": "Sport & fitness",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "outnorth_d8ddba1a_1x1.jpg",
+    "4x5": "outnorth_d8ddba1a_4x5.jpg",
+    "9x16": "outnorth_d8ddba1a_9x16.jpg"
+   }
+  },
+  {
    "n": "Pieces",
    "cb": "5 %",
    "cat": "Mode",
@@ -570,28 +603,6 @@
     "1x1": "sephora_16ab3e94_1x1.jpg",
     "4x5": "sephora_16ab3e94_4x5.jpg",
     "9x16": "sephora_16ab3e94_9x16.jpg"
-   }
-  },
-  {
-   "n": "The Nap",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
-   }
-  },
-  {
-   "n": "Viaplay",
-   "cb": "60 kr",
-   "cat": "Services",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "viaplay_890ff5f9_1x1.jpg",
-    "4x5": "viaplay_890ff5f9_4x5.jpg",
-    "9x16": "viaplay_890ff5f9_9x16.jpg"
    }
   }
  ],
