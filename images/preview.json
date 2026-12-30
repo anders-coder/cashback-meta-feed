@@ -177,6 +177,17 @@
    }
   },
   {
+   "n": "GO DREAM",
+   "cb": "5 %",
+   "cat": "Oplevelser & underholdning",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "go-dream_a1b9cc95_1x1.jpg",
+    "4x5": "go-dream_a1b9cc95_4x5.jpg",
+    "9x16": "go-dream_a1b9cc95_9x16.jpg"
+   }
+  },
+  {
    "n": "HelloFresh",
    "cb": "150 kr",
    "cat": "Dagligvarer",
@@ -243,36 +254,25 @@
    }
   },
   {
-   "n": "Viaplay",
-   "cb": "60 kr",
-   "cat": "Services",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "viaplay_890ff5f9_1x1.jpg",
-    "4x5": "viaplay_890ff5f9_4x5.jpg",
-    "9x16": "viaplay_890ff5f9_9x16.jpg"
-   }
-  },
-  {
-   "n": "The Nap",
-   "cb": "8 %",
+   "n": "Home-Tex",
+   "cb": "6 %",
    "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "the-nap_e578e9a0_1x1.jpg",
-    "4x5": "the-nap_e578e9a0_4x5.jpg",
-    "9x16": "the-nap_e578e9a0_9x16.jpg"
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
    }
   },
   {
-   "n": "Dyson",
-   "cb": "2 %",
+   "n": "Gastrotools",
+   "cb": "5 %",
    "cat": "Bolig & have",
    "tier": "popular",
    "imgs": {
-    "1x1": "dyson_8e1368c6_1x1.jpg",
-    "4x5": "dyson_8e1368c6_4x5.jpg",
-    "9x16": "dyson_8e1368c6_9x16.jpg"
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
    }
   },
   {
@@ -485,17 +485,6 @@
    }
   },
   {
-   "n": "Blue Glass",
-   "cb": "8 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "blue-glass_35dab11f_1x1.jpg",
-    "4x5": "blue-glass_35dab11f_4x5.jpg",
-    "9x16": "blue-glass_35dab11f_9x16.jpg"
-   }
-  },
-  {
    "n": "Daily Living",
    "cb": "6 %",
    "cat": "Bolig & have",
@@ -507,6 +496,17 @@
    }
   },
   {
+   "n": "Dyson",
+   "cb": "2 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "dyson_8e1368c6_1x1.jpg",
+    "4x5": "dyson_8e1368c6_4x5.jpg",
+    "9x16": "dyson_8e1368c6_9x16.jpg"
+   }
+  },
+  {
    "n": "eesy mobil",
    "cb": "200 kr",
    "cat": "Services",
@@ -515,28 +515,6 @@
     "1x1": "eesy-mobil_f2ab4100_1x1.jpg",
     "4x5": "eesy-mobil_f2ab4100_4x5.jpg",
     "9x16": "eesy-mobil_f2ab4100_9x16.jpg"
-   }
-  },
-  {
-   "n": "Gastrotools",
-   "cb": "5 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
-   }
-  },
-  {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
    }
   },
   {
@@ -573,6 +551,17 @@
    }
   },
   {
+   "n": "Onyx Cookware",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "onyx-cookware_ed85031f_1x1.jpg",
+    "4x5": "onyx-cookware_ed85031f_4x5.jpg",
+    "9x16": "onyx-cookware_ed85031f_9x16.jpg"
+   }
+  },
+  {
    "n": "Outnorth",
    "cb": "3 %",
    "cat": "Sport & fitness",
@@ -603,6 +592,28 @@
     "1x1": "sephora_16ab3e94_1x1.jpg",
     "4x5": "sephora_16ab3e94_4x5.jpg",
     "9x16": "sephora_16ab3e94_9x16.jpg"
+   }
+  },
+  {
+   "n": "The Nap",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "the-nap_e578e9a0_1x1.jpg",
+    "4x5": "the-nap_e578e9a0_4x5.jpg",
+    "9x16": "the-nap_e578e9a0_9x16.jpg"
+   }
+  },
+  {
+   "n": "Viaplay",
+   "cb": "60 kr",
+   "cat": "Services",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "viaplay_890ff5f9_1x1.jpg",
+    "4x5": "viaplay_890ff5f9_4x5.jpg",
+    "9x16": "viaplay_890ff5f9_9x16.jpg"
    }
   }
  ],
