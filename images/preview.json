@@ -265,14 +265,14 @@
    }
   },
   {
-   "n": "Gastrotools",
+   "n": "Pieces",
    "cb": "5 %",
-   "cat": "Bolig & have",
+   "cat": "Mode",
    "tier": "popular",
    "imgs": {
-    "1x1": "gastrotools_fc288770_1x1.jpg",
-    "4x5": "gastrotools_fc288770_4x5.jpg",
-    "9x16": "gastrotools_fc288770_9x16.jpg"
+    "1x1": "pieces_0ca680c0_1x1.jpg",
+    "4x5": "pieces_0ca680c0_4x5.jpg",
+    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
@@ -441,6 +441,17 @@
    }
   },
   {
+   "n": "AIVIQ",
+   "cb": "8 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "aiviq_49a6f28b_1x1.jpg",
+    "4x5": "aiviq_49a6f28b_4x5.jpg",
+    "9x16": "aiviq_49a6f28b_9x16.jpg"
+   }
+  },
+  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -518,6 +529,17 @@
    }
   },
   {
+   "n": "Gastrotools",
+   "cb": "5 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "gastrotools_fc288770_1x1.jpg",
+    "4x5": "gastrotools_fc288770_4x5.jpg",
+    "9x16": "gastrotools_fc288770_9x16.jpg"
+   }
+  },
+  {
    "n": "LEGO",
    "cb": "5 %",
    "cat": "Børn",
@@ -551,17 +573,6 @@
    }
   },
   {
-   "n": "Onyx Cookware",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "onyx-cookware_ed85031f_1x1.jpg",
-    "4x5": "onyx-cookware_ed85031f_4x5.jpg",
-    "9x16": "onyx-cookware_ed85031f_9x16.jpg"
-   }
-  },
-  {
    "n": "Outnorth",
    "cb": "3 %",
    "cat": "Sport & fitness",
@@ -570,17 +581,6 @@
     "1x1": "outnorth_d8ddba1a_1x1.jpg",
     "4x5": "outnorth_d8ddba1a_4x5.jpg",
     "9x16": "outnorth_d8ddba1a_9x16.jpg"
-   }
-  },
-  {
-   "n": "Pieces",
-   "cb": "5 %",
-   "cat": "Mode",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "pieces_0ca680c0_1x1.jpg",
-    "4x5": "pieces_0ca680c0_4x5.jpg",
-    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
