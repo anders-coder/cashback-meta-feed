@@ -2,13 +2,13 @@
  "partners": [
   {
    "n": "Zalando Gavekort",
-   "cb": "15 %",
+   "cb": "8 %",
    "cat": "Mode",
    "tier": "highest",
    "imgs": {
-    "1x1": "zalando-gavekort_956ad93e_1x1.jpg",
-    "4x5": "zalando-gavekort_956ad93e_4x5.jpg",
-    "9x16": "zalando-gavekort_956ad93e_9x16.jpg"
+    "1x1": "zalando-gavekort_d94c82ed_1x1.jpg",
+    "4x5": "zalando-gavekort_d94c82ed_4x5.jpg",
+    "9x16": "zalando-gavekort_d94c82ed_9x16.jpg"
    }
   },
   {
@@ -166,6 +166,17 @@
    }
   },
   {
+   "n": "Løberen.dk",
+   "cb": "6 %",
+   "cat": "Sport & fitness",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "loberen_6259e1cf_1x1.jpg",
+    "4x5": "loberen_6259e1cf_4x5.jpg",
+    "9x16": "loberen_6259e1cf_9x16.jpg"
+   }
+  },
+  {
    "n": "Matas",
    "cb": "5 %",
    "cat": "Skønhed & pleje",
@@ -243,6 +254,17 @@
    }
   },
   {
+   "n": "Stelton.com",
+   "cb": "10 %",
+   "cat": "Bolig & have",
+   "tier": "popular",
+   "imgs": {
+    "1x1": "stelton_9793834e_1x1.jpg",
+    "4x5": "stelton_9793834e_4x5.jpg",
+    "9x16": "stelton_9793834e_9x16.jpg"
+   }
+  },
+  {
    "n": "3 Internet",
    "cb": "200 kr",
    "cat": "Services",
@@ -251,28 +273,6 @@
     "1x1": "3-internet_1cc614ee_1x1.jpg",
     "4x5": "3-internet_1cc614ee_4x5.jpg",
     "9x16": "3-internet_1cc614ee_9x16.jpg"
-   }
-  },
-  {
-   "n": "Home-Tex",
-   "cb": "6 %",
-   "cat": "Bolig & have",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "home-tex-1_4df9d045_1x1.jpg",
-    "4x5": "home-tex-1_4df9d045_4x5.jpg",
-    "9x16": "home-tex-1_4df9d045_9x16.jpg"
-   }
-  },
-  {
-   "n": "Pieces",
-   "cb": "5 %",
-   "cat": "Mode",
-   "tier": "popular",
-   "imgs": {
-    "1x1": "pieces_0ca680c0_1x1.jpg",
-    "4x5": "pieces_0ca680c0_4x5.jpg",
-    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
@@ -441,17 +441,6 @@
    }
   },
   {
-   "n": "AIVIQ",
-   "cb": "8 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "aiviq_49a6f28b_1x1.jpg",
-    "4x5": "aiviq_49a6f28b_4x5.jpg",
-    "9x16": "aiviq_49a6f28b_9x16.jpg"
-   }
-  },
-  {
    "n": "Alensa",
    "cb": "2 %",
    "cat": "Webshop",
@@ -540,6 +529,28 @@
    }
   },
   {
+   "n": "Home-Tex",
+   "cb": "6 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "home-tex-1_4df9d045_1x1.jpg",
+    "4x5": "home-tex-1_4df9d045_4x5.jpg",
+    "9x16": "home-tex-1_4df9d045_9x16.jpg"
+   }
+  },
+  {
+   "n": "Lampemesteren",
+   "cb": "4 %",
+   "cat": "Bolig & have",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "lampemesteren_7775d343_1x1.jpg",
+    "4x5": "lampemesteren_7775d343_4x5.jpg",
+    "9x16": "lampemesteren_7775d343_9x16.jpg"
+   }
+  },
+  {
    "n": "LEGO",
    "cb": "5 %",
    "cat": "Børn",
@@ -581,6 +592,17 @@
     "1x1": "outnorth_d8ddba1a_1x1.jpg",
     "4x5": "outnorth_d8ddba1a_4x5.jpg",
     "9x16": "outnorth_d8ddba1a_9x16.jpg"
+   }
+  },
+  {
+   "n": "Pieces",
+   "cb": "5 %",
+   "cat": "Mode",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "pieces_0ca680c0_1x1.jpg",
+    "4x5": "pieces_0ca680c0_4x5.jpg",
+    "9x16": "pieces_0ca680c0_9x16.jpg"
    }
   },
   {
