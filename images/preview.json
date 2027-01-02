@@ -540,17 +540,6 @@
    }
   },
   {
-   "n": "Lampemesteren",
-   "cb": "4 %",
-   "cat": "Bolig & have",
-   "tier": "catalog",
-   "imgs": {
-    "1x1": "lampemesteren_7775d343_1x1.jpg",
-    "4x5": "lampemesteren_7775d343_4x5.jpg",
-    "9x16": "lampemesteren_7775d343_9x16.jpg"
-   }
-  },
-  {
    "n": "LEGO",
    "cb": "5 %",
    "cat": "Børn",
@@ -581,6 +570,17 @@
     "1x1": "oister_1a51ba63_1x1.jpg",
     "4x5": "oister_1a51ba63_4x5.jpg",
     "9x16": "oister_1a51ba63_9x16.jpg"
+   }
+  },
+  {
+   "n": "Outdoor Adventure",
+   "cb": "4 %",
+   "cat": "Sport & fitness",
+   "tier": "catalog",
+   "imgs": {
+    "1x1": "outdoor-adventure_4ea4aeb4_1x1.jpg",
+    "4x5": "outdoor-adventure_4ea4aeb4_4x5.jpg",
+    "9x16": "outdoor-adventure_4ea4aeb4_9x16.jpg"
    }
   },
   {
